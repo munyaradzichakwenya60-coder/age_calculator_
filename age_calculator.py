@@ -29,10 +29,3 @@ while is_valid==False:
      else:
         print("Invalid ID number. Please try again.")
         
-              echo "# age_calculator" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/munyaradzichakwenya60-coder/age_calculator.git
-git push -u origin main
