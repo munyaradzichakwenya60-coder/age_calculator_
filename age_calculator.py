@@ -16,16 +16,18 @@ if year == 2026:
     print("Your favorite color is " + favorite_color + ".")
     is_valid=False
     
-while is_valid==False:   
-     id_number = input("Enter your ID number (must be 11 digits): ").upper()
-     numbers=id_number[0:8]
-     letters=id_number[8:9]
-     partC=id_number[9:11]
-     
-     if len(id_number) == 11 and numbers.isdigit() and letters.isalpha() and partC.isdigit():
+console=input("Do you want to enter your ID number? (yes/no): ")
+if console.lower() == "yes":    
+    while is_valid==False:   
+        id_number = input("Enter your ID number (must be 11 digits): ").upper()
+    numbers=id_number[0:8]
+    letters=id_number[8:9]
+    partC=id_number[9:11]
+    
+    if len(id_number) == 11 and numbers.isdigit() and letters.isalpha() and partC.isdigit():
         print("ID number is valid.")
         is_valid=True
         print("Welcome, " + name + "!" + "Your ID number is " + id_number + "!" + "Your favorite color is " + favorite_color + "!" + "You are " + gender + "!" + "You are from Zimbabwe!")
-     else:
+    else:
         print("Invalid ID number. Please try again.")
         
